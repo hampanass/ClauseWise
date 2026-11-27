@@ -3,6 +3,9 @@ import { fileURLToPath } from "node:url";
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  experimental: {
+    agentUpgrade: "security",
+  },
   turbopack: {
     root: fileURLToPath(new URL(".", import.meta.url)),
   },
